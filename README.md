@@ -1,11 +1,7 @@
-<div style="background-color:#f8f9fa; padding: 20px; border-radius: 10px; text-align: left;">
+<h1 align="left">Task Management Platform (Backend) 🌟</h1>
 
+[View the frontend code](https://github.com/krishnaprasad45/Task-Management-Platform-Client)
 
-<h1 align="left">Backend - Node.js + Express + MongoDB 🌟</h1>
-### [CLICK HERE TO SEE THE FRONTEND CODE 🌟](https://github.com/krishnaprasad45/Task-Management-Platform-Client)
-
-
-<h2 align="left">Task Management Platform - Server</h2>
 
 <p align="left">
   <img src="https://img.shields.io/badge/MERN-Stack-blueviolet" alt="MERN Stack">
@@ -16,50 +12,39 @@
   <img src="https://img.shields.io/badge/JWT-%F0%9F%94%92-red" alt="JWT">
 </p>
 
-<p align="left">
-  <a>About</a> •
-  <a>Technologies Used</a> •
-  <a>Features</a> •
-  <a>Usage</a> •
-  <a>Contributing</a> •
-  <a>Feedback</a>
-</p>
-
 ---
 
 ## About
 
-This repository contains the backend server for the Task Management Platform. It provides RESTful APIs to handle user authentication, task creation, updates, deletion, and comments. The server ensures secure and efficient task tracking for teams, enabling smooth collaboration and management of tasks across multiple users.
+This repository contains the backend server for the Task Management Platform. It provides RESTful APIs for user authentication, tasks and comments, so that teams can track their work securely.
 
 ## Technologies Used
 
 - Node.js
 - Express.js
-- MongoDB & Mongoose
+- MongoDB and Mongoose
 - JWT Authentication
 - RESTful API Design
 - ESLint
 
 ## Features
 
-- **User Management:** Signup, login, profile management, and list of all users.
-- **Task Management:** Create, list, update, and delete tasks.
-- **Comment Handling:** Add, update, and delete comments on tasks.
+- **User management:** Sign-up, login, profile management and a list of all users.
+- **Task management:** Create, list, update and delete tasks.
+- **Comments:** Update and delete comments on tasks.
 - **Secure APIs:** JWT-based authentication for secure access.
-- **Clean Code Structure:** Organized in controller, usecase, and repository pattern for maintainability.
+- **Clean code structure:** Organised into controllers, use cases and repositories, which makes it easier to maintain.
 
 ## Usage
 
 To get started with the backend:
 
 1. Clone this repository.
-2. Install dependencies using `npm install`.
-3. Start the server using `npm run dev` (for development) or `npm start` (for production).
-4. Access APIs via `http://localhost:5000/api`.
+2. Install the dependencies: `npm install`
+3. Create a `.env` file with your own values for `HOST`, `PORT`, `MONGO_URL` and `JWT_SECRETKEY`.
+4. Start the server: `npm start`
+5. Call the API at `http://localhost:<PORT>`.
 
 ## Feedback
 
-If you have any feedback, please reach out to me at krishnaprasadc45@gmail.com. <br>
-### [CLICK HERE TO SEE THE FRONTEND CODE 🌟](https://github.com/krishnaprasad45/Task-Management-Platform-Client)
-
-</div>
+If you have any feedback, please contact me at krishnaprasadc45@gmail.com. <br>
